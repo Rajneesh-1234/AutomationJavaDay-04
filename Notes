@@ -1,0 +1,8 @@
+| Feature       | String                    | StringBuffer             | StringBuilder       |
+| ------------- | ------------------------- | ------------------------ | ------------------- |
+| Mutability    | **Immutable**             | **Mutable**              | **Mutable**         |
+| Thread Safe   | Yes                       | Yes (synchronized)       | ❌ No               |
+| Performance   | Slow (new object created) | Slow                     | **Fastest**         |
+| Memory        | More                      | Less                     | Less                |
+| Introduced in | Java 1.0                  | Java 1.0                 | Java 1.5            |
+| Use case      | Fixed text                | Multi-thread environment | Single-thread, fast |
